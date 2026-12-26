@@ -1,0 +1,45 @@
+name: 缺陷报告
+description: 缺陷——标题、步骤、预期、实际、环境和证据。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue 标题用一行写清什么坏了、在哪里。下面每个字段对应缺陷报告的一个部分。
+  - type: textarea
+    id: steps
+    attributes:
+      label: 步骤
+      description: 编号列表，每行一个操作——从最开始写起（登录、“重置我的数据”）。
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期
+      description: 按需求应该出现什么——附上需求编号（R…）。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际
+      description: 商店实际显示了什么——屏幕上的文字和金额，一字不差。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: 浏览器及其版本、操作系统、窗口大小、页脚中的商店版本。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 服务器响应、错误信息或日志行——放在代码块里，让文本保持原样。
